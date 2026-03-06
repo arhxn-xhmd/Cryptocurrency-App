@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <!-- shield outline -->
+  <path d="M12 2 L20 5 V11.5 C20 16.1 16.5 20.6 12 22 C7.5 20.6 4 16.1 4 11.5 V5 L12 2 Z" />
+  <!-- larger checkmark inside -->
+  <path d="M8.5 12.5 L11.2 15.2 L15.8 9.6" stroke-width="2.2" fill="none"/>
+</svg>
