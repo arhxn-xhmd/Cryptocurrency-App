@@ -84,6 +84,13 @@ in your browser.
 
 ---
 
+## 🌐 Live Demo
+
+💰 View the live website here:  
+👉 https://arhxn-xhmd.github.io/Cryptocurrency-App/
+
+---
+
 ## ✨ Author
 
 **Arhaan Ahmed**
